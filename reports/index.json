@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261128-220049-g0mn",
+      "title": "Riddle Unleashed",
+      "commanders": [
+        "Riddle Unleashed"
+      ],
+      "guild": {
+        "id": "BBC7CDF4-0241-E611-80D4-E4115BDFF975",
+        "name": "World Elite",
+        "tag": "WE"
+      },
+      "dateStart": "2026-11-28T14:00:49.000Z",
+      "dateEnd": "2026-11-28T14:57:50.452Z",
+      "dateLabel": "2026/11/28 22:00:49 - 2026/11/28 22:57:50",
+      "url": "https://riddlemt.github.io/Riddle-Log/?report=20261128-220049-g0mn",
+      "publishedBy": "RiddleMT",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 28,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 20,
+        "avgEnemySize": 33
+      }
+    },
+    {
       "id": "20261115-085510-3v70",
       "title": "Grimaldi",
       "commanders": [
