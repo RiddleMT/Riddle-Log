@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261209-213643-mqys",
+      "title": "Riddle Unleashed",
+      "commanders": [
+        "Riddle Unleashed"
+      ],
+      "guild": {
+        "id": "BBC7CDF4-0241-E611-80D4-E4115BDFF975",
+        "name": "World Elite",
+        "tag": "WE"
+      },
+      "dateStart": "2026-12-09T13:36:43.000Z",
+      "dateEnd": "2026-12-09T14:10:44.871Z",
+      "dateLabel": "2026/12/9 21:36:43 - 2026/12/9 22:10:44",
+      "url": "https://riddlemt.github.io/Riddle-Log/?report=20261209-213643-mqys",
+      "publishedBy": "RiddleMT",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 24,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 22,
+        "avgEnemySize": 42
+      }
+    },
     {
       "id": "20261130-221947-n915",
       "title": "Sêxy Riddle",
