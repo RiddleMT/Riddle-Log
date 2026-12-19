@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261219-221500-yxfr",
+      "title": "Sêxy Riddle",
+      "commanders": [
+        "Sêxy Riddle"
+      ],
+      "guild": {
+        "id": "BBC7CDF4-0241-E611-80D4-E4115BDFF975",
+        "name": "World Elite",
+        "tag": "WE"
+      },
+      "dateStart": "2026-12-19T14:15:00.000Z",
+      "dateEnd": "2026-12-19T15:07:14.097Z",
+      "dateLabel": "2026/12/19 22:15:00 - 2026/12/19 23:07:14",
+      "url": "https://riddlemt.github.io/Riddle-Log/?report=20261219-221500-yxfr",
+      "publishedBy": "RiddleMT",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 13,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 33,
+        "avgEnemySize": 50
+      }
+    },
+    {
       "id": "20261219-175308-c13n",
       "title": "Sêxy Riddle",
       "commanders": [
