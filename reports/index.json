@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261227-115453-4b2s",
+      "title": "Baron Burr, Sêxy Riddle",
+      "commanders": [
+        "Baron Burr",
+        "Sêxy Riddle"
+      ],
+      "guild": {
+        "id": "BBC7CDF4-0241-E611-80D4-E4115BDFF975",
+        "name": "World Elite",
+        "tag": "WE"
+      },
+      "dateStart": "2026-12-27T03:54:53.000Z",
+      "dateEnd": "2026-12-27T14:28:43.642Z",
+      "dateLabel": "2026/12/27 11:54:53 - 2026/12/27 22:28:43",
+      "url": "https://riddlemt.github.io/Riddle-Log/?report=20261227-115453-4b2s",
+      "publishedBy": "RiddleMT",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 16,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 29,
+        "avgEnemySize": 43
+      }
+    },
+    {
       "id": "20261226-222237-4irc",
       "title": "Riddle Unleashed",
       "commanders": [
